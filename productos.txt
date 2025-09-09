@@ -1,0 +1,5 @@
+P1;Audífonos;4462
+P2;Zapatos;5428
+P3;Camiseta;6270
+P4;Pantalón;5751
+P5;Celular;9228
